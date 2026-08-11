@@ -8,45 +8,6 @@ My work focuses on **Machine Learning, Predictive Analytics, Time Series Forecas
 
 I'm currently open to collaborating on **freelance, outsourcing, open-source, and AI consulting projects**.
 
----
-
-# 🚀 Featured Projects
-
-### 🚖 Taxi Demand Forecasting
-Developed multiple forecasting models to predict hourly airport taxi demand using feature engineering, Linear Regression, Random Forest, LightGBM, AutoReg, and SARIMA.
-
-**Skills:** Time Series • Feature Engineering • Forecasting • Model Selection • RMSE Optimization
-
----
-
-### 🚗 Used Vehicle Price Prediction
-Built regression models to estimate vehicle prices using exploratory data analysis, feature engineering, and ensemble learning techniques.
-
-**Skills:** Regression • Feature Engineering • Gradient Boosting • Model Evaluation
-
----
-
-### 🎬 Movie Recommendation System
-Developed recommendation models using similarity metrics and machine learning techniques to personalize movie suggestions.
-
-**Skills:** Recommendation Systems • Machine Learning • Data Analysis
-
----
-
-### 📱 Customer Churn Prediction
-Built classification models to identify customers likely to leave a service, comparing multiple algorithms and evaluation metrics.
-
-**Skills:** Classification • Feature Engineering • ROC-AUC • F1 Score
-
----
-
-### 📈 Predictive Analytics Projects
-Implemented end-to-end machine learning workflows including data cleaning, feature engineering, hyperparameter tuning, model comparison, and business interpretation.
-
----
-
-## 🛠 Technical Skills
-
 ### Programming
 
 - Python
